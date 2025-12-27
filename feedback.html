@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Feedback</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #fff3e0, #e3f2fd);
+      margin: 0;
+    }
+
+    header {
+      background-color: #ff7043;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .feedback-card {
+      background: white;
+      padding: 18px;
+      margin-bottom: 20px;
+      border-left: 6px solid #ff7043;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .feedback-card:hover {
+      transform: scale(1.03);
+    }
+
+    .feedback-card p {
+      margin: 0;
+      font-style: italic;
+      color: #444;
+    }
+
+    .back-btn {
+      display: block;
+      margin-top: 30px;
+      text-align: center;
+      text-decoration: none;
+      font-weight: bold;
+      color: #ff7043;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>💬 Feedback from Students</h2>
+    <p>What students are saying about the portal</p>
+  </header>
+
+  <div class="container">
+
+    <div class="feedback-card">
+      <p>“The project submission portal is easy to use!”</p>
+    </div>
+
+    <div class="feedback-card">
+      <p>“Would love to get deadline reminders!”</p>
+    </div>
+
+    <a href="admin.html" class="back-btn">⬅ Back to Dashboard</a>
+
+  </div>
+
+</body>
+</html>

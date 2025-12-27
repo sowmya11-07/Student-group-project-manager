@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Students</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e8f5e9, #e3f2fd);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #2e7d32;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #4caf50;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f5f5f5;
+    }
+
+    tr:hover {
+      background-color: #e8f5e9;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #2e7d32;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>👩‍🎓 List of Registered Students</h2>
+  </header>
+
+  <div class="container">
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Roll No</th>
+        <th>Project</th>
+      </tr>
+
+      <tr>
+        <td>Lakshmi Charitha</td>
+        <td>101</td>
+        <td>Smart Waste System</td>
+      </tr>
+
+      <tr>
+        <td>Thoshinika</td>
+        <td>102</td>
+        <td>Traffic Management</td>
+      </tr>
+
+      <tr>
+        <td>Sowmya</td>
+        <td>103</td>
+        <td>Green Technology</td>
+      </tr>
+
+      <tr>
+        <td>Shyam</td>
+        <td>104</td>
+        <td>Waste Water Treatment</td>
+      </tr>
+    </table>
+
+    <a href="admin.html" class="back-btn">⬅ Back to Dashboard</a>
+  </div>
+
+</body>
+</html>

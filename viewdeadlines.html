@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>View Deadlines</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #283048, #859398);
+  }
+
+  header {
+    background-color: #37474f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .deadline-card {
+    background: white;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+  }
+
+  .deadline-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .date {
+    background-color: #d32f2f;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+  }
+
+  .back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>⏰ Upcoming Deadlines</h1>
+</header>
+
+<div class="container">
+
+  <div class="deadline-card">
+    <span>📄 Project Proposal</span>
+    <span class="date">15 Nov 2025</span>
+  </div>
+
+  <div class="deadline-card">
+    <span>📝 Mid Review</span>
+    <span class="date">25 Nov 2025</span>
+  </div>
+
+  <div class="deadline-card">
+    <span>✅ Final Submission</span>
+    <span class="date">10 Dec 2025</span>
+  </div>
+
+  <a href="user.html" class="back-btn">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

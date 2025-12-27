@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>View Projects</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: #333;
+  }
+
+  header {
+    background-color: #0d47a1;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .project-card {
+    background: white;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+  }
+
+  .project-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+  }
+
+  .in-progress { background-color: #ff9800; }
+  .completed   { background-color: #4caf50; }
+  .submitted   { background-color: #2196f3; }
+
+  .back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>💼 Your Projects</h1>
+</header>
+
+<div class="container">
+
+  <div class="project-card">
+    <span>AI Study Assistant</span>
+    <span class="status in-progress">In Progress</span>
+  </div>
+
+  <div class="project-card">
+    <span>Smart Waste Bin</span>
+    <span class="status completed">Completed</span>
+  </div>
+
+  <div class="project-card">
+    <span>Virtual Attendance System</span>
+    <span class="status submitted">Submitted</span>
+  </div>
+
+  <a href="user.html" class="back-btn">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+body{
+    background-color: wheat;
+    color: black;
+    border:0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+}
+.main{
+    background-color:rgb(3, 19, 42);
+    color: white;
+    padding:50px;
+    text-align: center;
+    padding-left: 150px;
+    padding-right: 130px;
+}
+form{
+    color: black;
+    background-color: wheat;
+    text-align: center;
+    display: inline-block;
+    padding: 10px 20px;
+    padding-bottom: 50px;
+    margin-top: 70px;
+}
+h1{
+    color:black;
+    font-style: italic;
+    text-decoration: underline;
+    background-color:wheat;
+}
+input[type="submit"], input[type="reset"]{
+    background-color: #004466;   
+    color: white;                
+    border: none;                
+    padding: 10px 20px;         
+    margin: 5px;                 
+    border-radius: 5px;          
+    cursor: pointer;             
+    font-size: 16px;
+}
+input[type="submit"]:hover {
+    background-color: #aa0000;
+}
+
+input[type="reset"]:hover {
+    background-color: #aa0000;
+}

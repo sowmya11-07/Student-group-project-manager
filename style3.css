@@ -1,0 +1,64 @@
+body{
+    background-color:darkred;
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+header{
+    text-align: center;
+    background-color:seashell;
+    margin: 10px;
+    padding: 10px;
+}
+div{
+    text-align: center;
+    font-size: 20px;
+    color: whitesmoke;
+    margin-top: 30px;
+    display: block;
+    background-color:wheat;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.h1{
+    color: black;
+    background-color: bisque;
+}
+label{
+    color: brown;
+}
+button{
+    background-color:rosybrown;
+    color: black;
+    padding: 10px;
+    cursor: pointer;
+}
+:placeholder-shown{
+    background-color: whitesmoke;
+    color: black;
+}
+a{
+    bottom: 10px;
+}
+box{
+    background-color: aquamarine;
+    color: darkred;
+    display: flex;
+    align-items: center;
+    padding:100px;
+    padding-left: 350px;
+
+}
+button:hover{
+    background-color: gold;
+    color: black;
+}
+option{
+    color: brown;
+}
+p{
+    color: rgb(24, 3, 1);
+}
+input[type="file"]{
+    background-color: rgb(205, 80, 80);
+    cursor: pointer;
+}

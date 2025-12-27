@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(219, 12, 234);
+    border-radius: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+header{
+    background-color:rgb(66, 3, 70);
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    margin: 0px 20px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bolder;
+}
+.main{
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+}
+button{
+    padding: 10px;
+    background-color: rosybrown;
+    color: black;
+    display: inline-block;
+    margin: 30px;
+    margin-top: 2px;;
+}
+.button-container{
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 98%;
+}
+button:hover{
+    background-color: gold;
+}
+a:hover{
+    color:red;
+    text-decoration:underline;
+}
